@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/theme/AppTheme.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/theme/UIStyles.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/LoginFrame.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/TeacherFrame.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/StudentFrame.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/teacher/TeacherClassPanel.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/teacher/CreateAssignmentDialog.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/teacher/TeacherAssignmentsPanel.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/teacher/TeacherSubmissionsPanel.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/teacher/TeacherStatsPanel.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/student/StudentClassPanel.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/student/StudentAssignmentsPanel.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/student/StudentSubmitPanel.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/RegisterDialog.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/tabs/teacher/ClassStudentsDialog.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/config/AppConfig.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/rmi/RmiClient.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/main/ClientMain.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/callback/ClientCallbackImpl.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/theme/RoundedBorder.java</file>
+            <file>file:/C:/Users/ADMIN/Downloads/Elearning-Client/src/ui/theme/UiTheme.java</file>
+        </group>
+    </open-files>
+</project-private>
